@@ -2,6 +2,8 @@
 
 **Architect turned Full-Stack Web, Rust & MCP/AI Engineer** based in Da Nang, Vietnam.
 
+[![Live 3D Scroll-World Demo](https://img.shields.io/badge/Live_Demo-Scroll--World_3D_Landing-F59E0B?style=for-the-badge&logo=githubpages&logoColor=white)](https://hoangkts.github.io/scroll-world-landing/) [![GitHub Profile](https://img.shields.io/badge/GitHub-@hoangkts-181717?style=for-the-badge&logo=github)](https://github.com/hoangkts)
+
 I combine real-world domain expertise in **Architecture, Engineering & Construction (AEC)** and **Higher Education (EdTech)** with modern systems engineering to ship **custom Model Context Protocol (MCP) servers**, **browser-based OpenBIM/CAD tools**, **scroll-driven 3D landing pages**, and **production SaaS backends**.
 
 ---
@@ -21,12 +23,12 @@ I combine real-world domain expertise in **Architecture, Engineering & Construct
 
 | Project | Overview | Stack |
 | :--- | :--- | :--- |
-| [**aicontrol-mcp**](https://github.com/hoangkts/aicontrol-mcp) | Multi-agent coding orchestrator coordinating Claude Code, Codex & Gemini CLI in parallel via a **7-tool Streamable HTTP MCP server**, Git worktrees, secret redaction & Tauri v2 (**39 passing tests, 0 clippy warnings**). | `Rust`, `MCP`, `Tauri v2`, `xterm.js` |
+| [**aicontrol-mcp**](https://github.com/hoangkts/aicontrol-mcp) | Multi-agent coding orchestrator coordinating Claude Code, Codex & Gemini CLI in parallel via a **7-tool Streamable HTTP MCP server**, Git worktrees, secret redaction & Tauri v2 (**40 passing tests, 0 clippy warnings**). | `Rust`, `MCP`, `Tauri v2`, `xterm.js` |
 | [**aicad-openbim**](https://github.com/hoangkts/aicad-openbim) | OpenBIM Web Studio with 3D IFC viewer, model tree, inspector, YAML-driven **BIM Doctor** rule checker, Issues API, **BCF viewpoint sync**, and Playwright E2E tests. | `Next.js`, `Three.js`, `ThatOpen`, `FastAPI` |
 | [**cine3d-rs**](https://github.com/hoangkts/cine3d-rs) | Standalone pure-Rust 3D Cinema & Optical Grade Engine with a **13-tool MCP server (`cine3d-mcp`)**, 630+ optical styles, Rhai sandbox & FFmpeg MP4 + 48 kHz WAV export. | `Rust`, `MCP`, `FFmpeg`, `Rhai` |
 | [**ai-obe-studio**](https://github.com/hoangkts/ai-obe-studio) | Modular full-stack AI & Outcome-Based Education SaaS platform with 10 phased Prisma/PostgreSQL migrations, RBAC, audit logging, rubric engine & AI critique. | `NestJS`, `Next.js`, `Prisma`, `Docker` |
 | [**s3-upload-microservice**](https://github.com/hoangkts/s3-upload-microservice) | Production S3-compatible media/file upload API with **Sharp** compression, presigned URLs, rotatable API tokens, **BullMQ/Redis** workers, auto-generated **OpenAPI + TS SDK** & Vitest suite. | `Fastify`, `TypeScript`, `S3`, `BullMQ` |
-| [**scroll-world-landing**](https://github.com/hoangkts/scroll-world-landing) | Local human-in-the-loop studio for Apple-style **scroll-driven 3D/video landing pages** with `ffprobe`/PSNR seam verification and static web bundling. | `Python`, `FFmpeg`, `Interactive Web` |
+| [**scroll-world-landing**](https://github.com/hoangkts/scroll-world-landing) | Local human-in-the-loop studio for Apple-style **scroll-driven 3D/video landing pages** with `ffprobe`/PSNR seam verification and static web bundling ([**Live Interactive Demo**](https://hoangkts.github.io/scroll-world-landing/)). | `Python`, `FFmpeg`, `Interactive Web` |
 | [**DAU-alumni**](https://github.com/hoangkts/DAU-alumni) | Live production alumni & event management platform ([`alumni.ktd.edu.vn`](https://alumni.ktd.edu.vn)) with Google OAuth (JWKS), dynamic QR ticketing & CI/CD. | `React 19`, `Express`, `PostgreSQL 17` |
 | [**floodmap**](https://github.com/hoangkts/floodmap) | Real-time urban flood mapping & alert WebGIS combining YOLO traffic-camera vision, IoT sensors & AI forecasting. | `TypeScript`, `Leaflet`, `YOLO`, `WebGIS` |
 
